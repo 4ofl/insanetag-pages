@@ -90,9 +90,10 @@
         events describe activity only. The bot does not record audio or video.
       </p>
       <p>
-        Administrators can enable message text for edit and deletion logs. When
-        enabled, the bot saves the latest version of eligible messages it
-        receives in that server to a local SQLite database. This cache survives
+        Message text is on by default for edit and deletion logs. Once an
+        administrator configures a restricted log channel and either event is
+        enabled, the bot stores the latest version of eligible messages it
+        receives in that server in a local SQLite database. This cache survives
         restarts. It includes message text, author, server, channel, parent
         channel and message IDs, bot status, timing information, attachment
         names and sticker names when available. It does not download attachment
