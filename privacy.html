@@ -90,14 +90,31 @@
         events describe activity only. The bot does not record audio or video.
       </p>
       <p>
-        Message logs can include edit and deletion details. Administrators can
-        opt in to text excerpts and attachment names where available. In
-        addition to Discord’s client cache, the bot keeps a temporary in-memory
-        copy of up to 1,500 recent eligible messages for up to 30 minutes to
-        show changes. These copies are not written to the bot’s database and are
-        lost on restart. The bot skips message logging in its ticket and log
-        channels. Moderation reasons can still appear in staff logs. Access
-        depends on the server’s channel permissions.
+        Administrators can enable message text for edit and deletion logs. When
+        enabled, the bot saves the latest version of eligible messages it
+        receives in that server to a local SQLite database. This cache survives
+        restarts. It includes message text, author, server, channel, parent
+        channel and message IDs, bot status, timing information, attachment
+        names and sticker names when available. It does not download attachment
+        files. The bot excludes direct messages, its ticket and log channels,
+        and messages covered by server exclusions. Staff logs may show excerpts
+        of previous and new text, deleted text and moderation reasons. Channel
+        permissions determine who can see them.
+      </p>
+      <h2>Message retention</h2>
+      <p>
+        The default cache period is <strong>7 days</strong>. Each server’s
+        administrators can choose 1, 3, 7, 14 or 30 days. The period starts when
+        the bot receives a message or its latest edit. An edit replaces the
+        previous cached version. When the bot receives a deletion event, it
+        removes the cached copy. Disabling message text clears the server’s
+        cache. Reducing retention removes entries outside the new window.
+      </p>
+      <p>
+        Expired copies are unavailable for logging. The bot cleans up expired
+        rows every minute while running and at startup after downtime. This
+        period applies to the active cache. Messages already posted to Discord
+        staff channels and separate database backups can remain until removed.
       </p>
       <h2>What we store</h2>
       <p>
@@ -117,10 +134,10 @@
       </p>
       <h2>Retention and removal</h2>
       <p>
-        Database records have no automatic expiry. Closing a ticket deletes its
-        Discord channel but leaves ticket metadata. The database does not store
-        a ticket transcript. Separate Discord posts, staff logs and backups can
-        remain until removed.
+        Other database records have no automatic expiry. Closing a ticket
+        deletes its Discord channel but leaves ticket metadata. The database
+        does not store a ticket transcript. Separate Discord posts, staff logs
+        and backups can remain until removed.
       </p>
       <h2>Your choices</h2>
       <p>
