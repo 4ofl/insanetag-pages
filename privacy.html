@@ -78,16 +78,30 @@
       <p>
         In servers where the bot is installed, it processes member joins, roles,
         permissions and accessible messages to handle prefix commands, welcome
-        members and support moderation. When logging is enabled, it can copy
-        cached deleted message text, author and channel details into a staff
-        log.
+        members and support moderation.
+      </p>
+      <h2>Optional server logs</h2>
+      <p>
+        Server administrators can route activity to restricted Discord channels.
+        Depending on their settings, this may include member and role changes,
+        voice channel activity, reactions, poll participation, command names,
+        ticket activity, moderation actions and server changes. Logs may
+        identify participants, moderators, channels, reasons and times. Voice
+        events describe activity only. The bot does not record audio or video.
+      </p>
+      <p>
+        Message logs can include edit and deletion details. Administrators can
+        opt in to text excerpts where available. The bot skips message logging
+        in its ticket and log channels. Moderation reasons can still appear in
+        staff logs. Access depends on the server’s channel permissions.
       </p>
       <h2>What we store</h2>
       <p>
-        The bot’s local database holds server settings, warning reasons and
-        dates, moderator and member IDs, ticket categories, participants, status
-        and timestamps, and suggestion votes tied to user and message IDs. These
-        records support moderation, ticket management and one vote per account.
+        The bot’s local database holds server settings, including logging
+        preferences and filter IDs, warning reasons and dates, moderator and
+        member IDs, ticket categories, participants, status and timestamps, and
+        suggestion votes tied to user and message IDs. These records support
+        moderation, ticket management and one vote per account.
       </p>
       <h2>Who can see it</h2>
       <p>
