@@ -91,9 +91,13 @@
       </p>
       <p>
         Message logs can include edit and deletion details. Administrators can
-        opt in to text excerpts where available. The bot skips message logging
-        in its ticket and log channels. Moderation reasons can still appear in
-        staff logs. Access depends on the server’s channel permissions.
+        opt in to text excerpts and attachment names where available. In
+        addition to Discord’s client cache, the bot keeps a temporary in-memory
+        copy of up to 1,500 recent eligible messages for up to 30 minutes to
+        show changes. These copies are not written to the bot’s database and are
+        lost on restart. The bot skips message logging in its ticket and log
+        channels. Moderation reasons can still appear in staff logs. Access
+        depends on the server’s channel permissions.
       </p>
       <h2>What we store</h2>
       <p>
