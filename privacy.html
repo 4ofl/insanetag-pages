@@ -127,6 +127,19 @@
         of previous and new text, deleted text and moderation reasons. Channel
         permissions determine who can see them.
       </p>
+      <h2>Reminders and time lookups</h2>
+      <p>
+        Reminders store your Discord user ID, reminder text, scheduled time,
+        delivery preference and, for channel delivery, the destination server
+        and channel IDs. Delivered and canceled reminders are removed from the
+        active database. Failed reminders remain in your list until canceled or
+        cleared. Delivery preferences are saved for future reminders.
+      </p>
+      <p>
+        The location text you enter in the time lookup is sent to Open-Meteo to
+        look up the location’s timezone. Your Discord account ID is not included
+        in that request.
+      </p>
       <h2>Message retention</h2>
       <p>
         The default cache period is <strong>7 days</strong>. Each server’s
@@ -178,8 +191,9 @@
       <h2>Who can see it</h2>
       <p>
         Discord hosts posts and messages. Prefix and slash command replies are
-        visible in their channel by default. Slash commands offer an ephemeral option
-        to show the reply only to the requester. Ticket channels are intended for participants,
+        visible in their channel by default. Reminder replies default to
+        private. Slash commands offer an ephemeral option to show the reply only
+        to the requester. Ticket channels are intended for participants,
         assigned staff and administrators. ModMail channels are staff-side.
         Staff logs may include moderation reasons and deleted text. The bot
         operator can access the database and operational logs. Errors may
@@ -192,8 +206,9 @@
         until an administrator archives and deletes it. Staff can export a ZIP
         containing the HTML transcript and copies of channel attachments. The
         bot saves this ZIP to a restricted Discord log before deleting a ticket
-        channel. Servers can also save an HTML transcript with attachment links on closure. Discord posts, archives
-        and backups can remain until removed.
+        channel. Servers can also save an HTML transcript with attachment links
+        on closure. Discord posts, archives and backups can remain until
+        removed.
       </p>
       <h2>Your choices</h2>
       <p>
