@@ -132,6 +132,14 @@
         per person per server in memory until the bot restarts or the cache
         clears. This list excludes command arguments.
       </p>
+      <p>
+        The message builder keeps drafts and undo history in memory until
+        closed, published, inactive for about 30 minutes, or the bot restarts.
+        When staff save a template, the database stores its server ID, name,
+        text, formatting and links until staff replace or delete it. Templates
+        are shared with staff who can access the builder in that server.
+        Discord hosts published posts separately.
+      </p>
       <h2>Who can see it</h2>
       <p>
         Discord hosts posts and messages. Prefix commands and replies are
