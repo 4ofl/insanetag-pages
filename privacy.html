@@ -164,19 +164,31 @@
         are shared with staff who can access the builder in that server.
         Discord hosts published posts separately.
       </p>
+      <h2>Tickets and ModMail</h2>
+      <p>
+        Sending a first DM opens a topic picker. After you submit a form,
+        the bot relays subsequent DMs and attachments to a private support
+        channel until the conversation closes. Staff send replies through
+        the bot and their names may be hidden from the recipient. Staff
+        with access can see who sent each reply. Discord hosts the messages
+        and files. The bot stores case details, team assignments, ratings
+        and private staff notes in its database.
+      </p>
       <h2>Who can see it</h2>
       <p>
         Discord hosts posts and messages. Prefix commands and replies are
-        visible in their channel. Ticket channels are intended for the opener,
-        staff and administrators. Staff logs may include moderation reasons and
+        visible in their channel. Ticket channels are intended for participants,
+        assigned staff and administrators. ModMail channels are staff-side. Staff logs may include moderation reasons and
         deleted text. The bot operator can access the database and operational
         logs. Errors may include request details.
       </p>
       <h2>Retention and removal</h2>
       <p>
         Other database records have no automatic expiry. Closing a ticket
-        deletes its Discord channel but leaves ticket metadata. The database
-        does not store a ticket transcript. Separate Discord posts, staff logs
+        removes ordinary participant access and keeps the channel for reopening
+        until an administrator deletes it. Staff can export HTML transcripts
+        of channel messages, including attachment links. When enabled, the bot
+        posts transcripts in a restricted Discord log on closure. Separate Discord posts, staff logs
         and backups can remain until removed.
       </p>
       <h2>Your choices</h2>
