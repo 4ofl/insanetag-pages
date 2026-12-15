@@ -92,17 +92,18 @@
         The bot stores protection settings, exemptions, word lists, image
         fingerprints and moderation points. Bot join approvals store the bot ID,
         username, approving member ID and dates until removal or expiry. Join
-        alerts can identify the inviter and the approving member. Staff can clear points or set an
-        expiry. Jail records and channel recovery settings remain until release
-        or recovery. Short-term detection counters use memory. Bulk review
-        lists expire after two minutes. Optional image checks process Discord
-        attachments locally in memory. They do not retain image files.
+        alerts can identify the inviter and the approving member. Staff can
+        clear points or set an expiry. Jail records and channel recovery
+        settings remain until release or recovery. Short-term detection counters
+        use memory. Bulk review lists expire after two minutes. Optional image
+        checks process Discord attachments locally in memory. They do not retain
+        image files.
       </p>
       <p>
         If an administrator enables snipe, authorized staff can privately
-        retrieve the most recent eligible deleted message in its channel for
-        60 seconds. This temporary copy uses the existing logging cache and
-        is held in memory. Hidden categories are excluded.
+        retrieve the most recent eligible deleted message in its channel for 60
+        seconds. This temporary copy uses the existing logging cache and is held
+        in memory. Hidden categories are excluded.
       </p>
       <h2>Optional server logs</h2>
       <p>
@@ -150,45 +151,47 @@
         moderation, ticket management and one vote per account.
       </p>
       <p>
-        If you pin a command in Help, we store its name with your Discord
-        user and server IDs. Unpin it to remove it. Each server keeps up to
-        five pins per person. Help also keeps up to five recent command names
-        per person per server in memory until the bot restarts or the cache
-        clears. This list excludes command arguments.
+        If you pin a command in Help, we store its name with your Discord user
+        and server IDs. Unpin it to remove it. Each server keeps up to five pins
+        per person. Help also keeps up to five recent command names per person
+        per server in memory until the bot restarts or the cache clears. This
+        list excludes command arguments.
       </p>
       <p>
         The message builder keeps drafts and undo history in memory until
         closed, published, inactive for about 30 minutes, or the bot restarts.
         When staff save a template, the database stores its server ID, name,
         text, formatting and links until staff replace or delete it. Templates
-        are shared with staff who can access the builder in that server.
-        Discord hosts published posts separately.
+        are shared with staff who can access the builder in that server. Discord
+        hosts published posts separately.
       </p>
       <h2>Tickets and ModMail</h2>
       <p>
-        Sending a first DM opens a topic picker. After you submit a form,
-        the bot relays subsequent DMs and attachments to a private support
-        channel until the conversation closes. Staff send replies through
-        the bot and their names may be hidden from the recipient. Staff
-        with access can see who sent each reply. Discord hosts the messages
-        and files. The bot stores case details, team assignments, ratings
-        and private staff notes in its database.
+        Sending a first DM opens a topic picker. After you submit a form, the
+        bot relays subsequent DMs and attachments to a private support channel
+        until the conversation closes. Staff send replies through the bot and
+        their names may be hidden from the recipient. Staff with access can see
+        who sent each reply. Discord hosts the messages and files. The bot
+        stores case details, team assignments, ratings and private staff notes
+        in its database.
       </p>
       <h2>Who can see it</h2>
       <p>
         Discord hosts posts and messages. Prefix commands and replies are
         visible in their channel. Ticket channels are intended for participants,
-        assigned staff and administrators. ModMail channels are staff-side. Staff logs may include moderation reasons and
-        deleted text. The bot operator can access the database and operational
-        logs. Errors may include request details.
+        assigned staff and administrators. ModMail channels are staff-side.
+        Staff logs may include moderation reasons and deleted text. The bot
+        operator can access the database and operational logs. Errors may
+        include request details.
       </p>
       <h2>Retention and removal</h2>
       <p>
         Other database records have no automatic expiry. Closing a ticket
         removes ordinary participant access and keeps the channel for reopening
-        until an administrator deletes it. Staff can export HTML transcripts
-        of channel messages, including attachment links. When enabled, the bot
-        posts transcripts in a restricted Discord log on closure. Separate Discord posts, staff logs
+        until an administrator archives and deletes it. Staff can export a ZIP
+        containing the HTML transcript and copies of channel attachments. The
+        bot saves this ZIP to a restricted Discord log before deleting a ticket
+        channel. Servers can also save a ZIP on closure. Discord posts, archives
         and backups can remain until removed.
       </p>
       <h2>Your choices</h2>
