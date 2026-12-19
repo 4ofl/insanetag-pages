@@ -7,65 +7,107 @@
     <style>
       :root {
         color-scheme: dark;
-        background: #101012;
-        color: #ededf0;
+        background: #111111;
+        color: #f3f3f3;
         font:
-          17px/1.65 system-ui,
+          16px/1.65 system-ui,
           sans-serif;
       }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      header,
       main {
-        max-width: 660px;
-        margin: auto;
-        padding: 7vh 6vw;
+        width: min(100% - 3rem, 42rem);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.65rem 1.25rem;
+        padding-block: 1.5rem;
+        border-bottom: 1px solid #2a2a2a;
+        font-size: 0.875rem;
       }
       nav {
         display: flex;
-        gap: 1em;
-        align-items: center;
-        font-size: 0.86rem;
-      }
-      strong {
-        margin-right: auto;
-        letter-spacing: 0.05em;
-      }
-      strong:before {
-        content: "";
-        display: inline-block;
-        width: 0.7em;
-        height: 0.85em;
-        background: #ff4500;
-        transform: skew(-16deg);
-        margin-right: 0.55em;
+        gap: 1.125rem;
       }
       a {
-        color: #ff9169;
-        text-underline-offset: 4px;
+        color: #dedede;
+        text-underline-offset: 0.2em;
+      }
+      a:hover,
+      [aria-current="page"] {
+        color: #fff;
+      }
+      a:focus-visible {
+        outline: 2px solid #ffb19b;
+        outline-offset: 4px;
+      }
+      header a {
+        text-decoration: none;
+      }
+      header a:hover,
+      nav [aria-current="page"] {
+        text-decoration: underline;
+      }
+      .brand {
+        color: #fff;
+        font-weight: 650;
+      }
+      nav a,
+      small {
+        color: #b3b3b3;
+      }
+      main {
+        padding-block: clamp(2.75rem, 8vw, 5.5rem) 4rem;
       }
       h1 {
-        font-size: clamp(2rem, 7vw, 3.4rem);
-        letter-spacing: -0.05em;
-        line-height: 1.1;
-        margin: 1.4em 0 0.25em;
+        margin: 0;
+        font-size: clamp(2rem, 7vw, 3.25rem);
+        font-weight: 650;
+        letter-spacing: -0.045em;
+        line-height: 1.12;
+        text-wrap: balance;
       }
-      p,
-      small {
-        color: #c0c0c9;
+      p {
+        margin: 0.8rem 0;
+        color: #c6c6c6;
       }
       h2 {
         font-size: 1.15rem;
-        margin: 2em 0 0.4em;
+        line-height: 1.35;
       }
-      p {
-        margin: 0.4em 0;
+
+      small {
+        display: block;
+        margin-top: 0.7rem;
+      }
+      h2 {
+        margin: 2.25rem 0 0.65rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid #2a2a2a;
+      }
+      main a {
+        overflow-wrap: anywhere;
       }
     </style>
   </head>
   <body>
-    <main>
-      <nav>
-        <strong>INSANE TAG</strong><a href="terms.html">Terms</a
-        ><a href="privacy.html">Privacy</a>
+    <header>
+      <a class="brand" href="./">Insane Tag</a>
+      <nav aria-label="Policies">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html" aria-current="page">Terms</a>
       </nav>
+    </header>
+    <main>
       <h1>Terms of Service</h1>
       <small>Discord app &nbsp;·&nbsp; December 15, 2026</small>
       <h2>Using Insane Tag</h2>
@@ -98,10 +140,11 @@
       </p>
       <h2>Quote cards</h2>
       <p>
-        Quote cards use the <a href="https://github.com/OpenMiQ/makeitaquote">Make It a Quote</a>
+        Quote cards use the
+        <a href="https://github.com/OpenMiQ/makeitaquote">Make It a Quote</a>
         renderer adapted by June, under the MIT license. Emoji artwork uses
-        <a href="https://github.com/discord/twemoji">Discord Twemoji</a>,
-        by Twitter, Inc. and contributors under
+        <a href="https://github.com/discord/twemoji">Discord Twemoji</a>, by
+        Twitter, Inc. and contributors under
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
       </p>
       <h2>Questions and appeals</h2>

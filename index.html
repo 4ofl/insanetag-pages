@@ -11,89 +11,130 @@
     <style>
       :root {
         color-scheme: dark;
-        background: #101012;
-        color: #ededf0;
+        background: #111111;
+        color: #f3f3f3;
         font:
-          16px/1.6 system-ui,
+          16px/1.65 system-ui,
           sans-serif;
+      }
+      * {
+        box-sizing: border-box;
       }
       body {
         margin: 0;
       }
+      header,
       main {
-        max-width: 36rem;
-        margin: 0 auto;
-        padding: clamp(3rem, 13vh, 8rem) 1.5rem 3rem;
+        width: min(100% - 3rem, 42rem);
+        margin-inline: auto;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.65rem 1.25rem;
+        padding-block: 1.5rem;
+        border-bottom: 1px solid #2a2a2a;
+        font-size: 0.875rem;
+      }
+      nav {
+        display: flex;
+        gap: 1.125rem;
+      }
+      a {
+        color: #dedede;
+        text-underline-offset: 0.2em;
+      }
+      a:hover,
+      [aria-current="page"] {
+        color: #fff;
+      }
+      a:focus-visible {
+        outline: 2px solid #ffb19b;
+        outline-offset: 4px;
+      }
+      header a {
+        text-decoration: none;
+      }
+      header a:hover,
+      nav [aria-current="page"] {
+        text-decoration: underline;
+      }
+      .brand {
+        color: #fff;
+        font-weight: 650;
+      }
+      nav a,
+      small {
+        color: #b3b3b3;
+      }
+      main {
+        padding-block: clamp(2.75rem, 8vw, 5.5rem) 4rem;
       }
       h1 {
         margin: 0;
-        font-size: clamp(2.25rem, 8vw, 3.25rem);
-        line-height: 1.15;
+        font-size: clamp(2rem, 7vw, 3.25rem);
+        font-weight: 650;
         letter-spacing: -0.045em;
+        line-height: 1.12;
+        text-wrap: balance;
       }
       p {
         margin: 0.8rem 0;
-        color: #c0c0c9;
+        color: #c6c6c6;
       }
-      ol {
-        margin: 1.4rem 0;
-        padding-left: 1.25rem;
+      h2 {
+        font-size: 1.15rem;
+        line-height: 1.35;
       }
-      li + li {
-        margin-top: 0.35rem;
-      }
-      code {
-        color: #f0f0f4;
-      }
-      a {
-        color: #ff9169;
-        text-underline-offset: 0.25em;
+
+      .intro {
+        max-width: 34rem;
+        margin: 1rem 0 1.5rem;
+        font-size: 1.075rem;
       }
       .discord {
         display: inline-block;
-        margin-top: 0.65rem;
-        padding: 0.55rem 0.9rem;
-        border: 1px solid #4d3932;
-        border-radius: 0.45rem;
-        color: #fff;
+        padding: 0.6rem 1rem;
+        border-radius: 0.375rem;
+        background: #f0f0f0;
+        color: #171717;
+        font-size: 0.925rem;
+        font-weight: 650;
         text-decoration: none;
       }
       .discord:hover {
-        background: #27201f;
+        background: #fff;
+        color: #111;
       }
-      a:focus-visible {
-        outline: 2px solid #ff9169;
-        outline-offset: 3px;
+      code {
+        color: #f3f3f3;
       }
-      footer {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem 1.25rem;
-        margin-top: 2.25rem;
-        font-size: 0.9rem;
+      .hint {
+        margin-top: 1rem;
+        font-size: 0.875rem;
       }
     </style>
   </head>
   <body>
+    <header>
+      <a class="brand" href="./" aria-current="page">Insane Tag</a>
+      <nav aria-label="Policies">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </header>
     <main>
-      <h1>Insane Tag</h1>
-      <p>Link your Roblox account to the Insane Tag Discord community.</p>
-      <ol>
-        <li>Run <code>/link</code> in the Insane Tag Discord server.</li>
-        <li>
-          Choose <strong>Connect Roblox</strong> and approve the request on
-          Roblox.
-        </li>
-        <li>Return to Discord to see your linked Roblox username.</li>
-      </ol>
-      <p>Use <code>/unlink</code> in Discord to disconnect.</p>
-      <a class="discord" href="https://discord.gg/udHWaaq4ZK"
-        >Join the Discord</a
+      <h1>Link your Roblox account</h1>
+      <p class="intro">
+        Run <code>/link</code> in Insane Tag on Discord, then choose
+        <strong>Connect Roblox</strong>.
+      </p>
+      <a class="discord" href="https://insanetag.duckdns.org/community"
+        >Open Discord</a
       >
-      <footer>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-      </footer>
+      <p class="hint">Use <code>/unlink</code> in Discord to disconnect.</p>
     </main>
   </body>
 </html>
