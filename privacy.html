@@ -161,9 +161,13 @@
       </p>
       <p>
         If an administrator enables snipe, authorized staff can privately
-        retrieve the most recent eligible deleted message in its channel for 60
-        seconds. This temporary copy uses the existing logging cache and is held
-        in memory. Hidden categories are excluded.
+        retrieve a configurable number of eligible events per channel
+        (ten by default), including deleted
+        messages, edits and removed reactions. The rolling history stays in the
+        local database until newer entries replace it, staff clear it, or the
+        feature is disabled. Administrators can enable independent capture and
+        allow specific viewers who can already read the channel. Hidden content
+        and excluded channels are omitted.
       </p>
       <h2>Optional server logs</h2>
       <p>
@@ -233,7 +237,14 @@
         staff notes, evidence links and reason edit history, moderator and
         member IDs, ticket categories, participants, status and timestamps, and
         suggestion votes tied to user and message IDs. These records support
-        moderation, ticket management and one vote per account.
+        moderation, ticket management and one vote per account. Giveaway
+        records include entrant and winner IDs. Level rewards track the role
+        IDs assigned by the bot so it can update rewards. Server automations
+        store their configured channels, triggers, messages and schedules.
+      </p>
+      <p>
+        The bot keeps the server and message IDs of prefix commands it handles
+        to prevent the same message from running a command twice after an edit.
       </p>
       <p>
         If you pin a command in Help, we store its name with your Discord user
