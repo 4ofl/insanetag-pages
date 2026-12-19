@@ -2,11 +2,98 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Link your Roblox account to the Insane Tag Discord community."
+    />
     <title>Insane Tag</title>
-    <meta http-equiv="refresh" content="0;url=terms.html" />
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #101012;
+        color: #ededf0;
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      body {
+        margin: 0;
+      }
+      main {
+        max-width: 36rem;
+        margin: 0 auto;
+        padding: clamp(3rem, 13vh, 8rem) 1.5rem 3rem;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2.25rem, 8vw, 3.25rem);
+        line-height: 1.15;
+        letter-spacing: -0.045em;
+      }
+      p {
+        margin: 0.8rem 0;
+        color: #c0c0c9;
+      }
+      ol {
+        margin: 1.4rem 0;
+        padding-left: 1.25rem;
+      }
+      li + li {
+        margin-top: 0.35rem;
+      }
+      code {
+        color: #f0f0f4;
+      }
+      a {
+        color: #ff9169;
+        text-underline-offset: 0.25em;
+      }
+      .discord {
+        display: inline-block;
+        margin-top: 0.65rem;
+        padding: 0.55rem 0.9rem;
+        border: 1px solid #4d3932;
+        border-radius: 0.45rem;
+        color: #fff;
+        text-decoration: none;
+      }
+      .discord:hover {
+        background: #27201f;
+      }
+      a:focus-visible {
+        outline: 2px solid #ff9169;
+        outline-offset: 3px;
+      }
+      footer {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.25rem;
+        margin-top: 2.25rem;
+        font-size: 0.9rem;
+      }
+    </style>
   </head>
   <body>
-    <a href="terms.html">Terms of Service</a> ·
-    <a href="privacy.html">Privacy Policy</a>
+    <main>
+      <h1>Insane Tag</h1>
+      <p>Link your Roblox account to the Insane Tag Discord community.</p>
+      <ol>
+        <li>Run <code>/link</code> in the Insane Tag Discord server.</li>
+        <li>
+          Choose <strong>Connect Roblox</strong> and approve the request on
+          Roblox.
+        </li>
+        <li>Return to Discord to see your linked Roblox username.</li>
+      </ol>
+      <p>Use <code>/unlink</code> in Discord to disconnect.</p>
+      <a class="discord" href="https://discord.gg/udHWaaq4ZK"
+        >Join the Discord</a
+      >
+      <footer>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </footer>
+    </main>
   </body>
 </html>
